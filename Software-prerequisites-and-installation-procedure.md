@@ -67,24 +67,24 @@ for installation instructions.
 
 If you need to compile RDKit by yourself, you will require several packages:
 
-* Python development libraries : under Ubuntu, install with ''apt-get install python-dev''
-under Fedora or CentOS/RHEL install with ''yum install python-devel'', if 
+* Python development libraries : under Ubuntu, install with **apt-get install python-dev**
+under Fedora or CentOS/RHEL install with **yum install python-devel**, if 
 you compiled Python by yourself you should have it.
 
 * Flex and Bison and Cmake, 3 packages used for building the software suite:
-''yum install flex bison cmake'' or ''apt-get install flex 
-bison cmake''. If you need to install the software manually, check:
+**yum install flex bison cmake** or **apt-get install flex 
+bison cmake**. If you need to install the software manually, check:
 http://www.gnu.org/software/bison or 
 http://flex.sourceforge.net or 
 http://www.cmake.org/cmake/resources/software.html or 
 
 * The boost library, a collection of tools commonly used in modern 
-programming: install with ''yum install boost boost-devel''
-or ''apt-get install libboost-all-dev''. Alternatively for a manual 
+programming: install with **yum install boost boost-devel**
+or **apt-get install libboost-all-dev**. Alternatively for a manual 
 install, see http://www.boost.org/users/download
 
-Before running the ''make'' command and after using 
-''cmake'' (see RDKit docs), run ''cmake -D RDK\_INSTALL\_INTREE=OFF .'' for 
+Before running the **make** command and after using 
+**cmake** (see RDKit docs), run **cmake -D RDK\_INSTALL\_INTREE=OFF .** for 
 choosing as installation path the default /usr/local
 
 Once the software is installed you need to define the two following 
