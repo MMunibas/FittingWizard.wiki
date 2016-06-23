@@ -1,1 +1,1 @@
-blabla
+[[https://github.com/FHedin/FittingWizard/blob/master/ressources/fw-all.png|alt=flowchart_all]]
