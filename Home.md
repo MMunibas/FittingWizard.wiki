@@ -1,3 +1,5 @@
+[[https://github.com/FHedin/FittingWizard/blob/master/ressources/workflow2.png|alt=banner]]
+
 Welcome to the FittingWizard wiki!
 
 The FittingWizard is a JavaFX application that assists the user for performing forcefield parameters optimisation by using Quantum Chemistry and Molecular Dynamics software.
