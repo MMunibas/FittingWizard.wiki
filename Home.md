@@ -1,4 +1,3 @@
-![](images/workflow2.png)
 
 Welcome to the FittingWizard wiki!
 
@@ -15,3 +14,5 @@ See the page [[Overview]] for an example of typical usage.
 See the page [[Workflow]] for a description of the logical succession of fitting steps.
 
 See [[Database-of-compounds]] for an example of how to use the integrated database browser. It also contains extra details concerning the SQL tables if you are interested in editing and/or modifying the database.
+
+![](images/workflow2.png)
