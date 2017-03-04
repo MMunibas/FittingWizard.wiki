@@ -11,14 +11,16 @@ Compounds can be searched by :
 
 -   By SMILES notation 
 
-[[https://github.com/FHedin/FittingWizard/blob/master/ressources/scr12.png|alt=fig12]]
-[[https://github.com/FHedin/FittingWizard/blob/master/ressources/scr13.png|alt=fig13]]
-[[https://github.com/FHedin/FittingWizard/blob/master/ressources/scr14.png|alt=fig14]]
+![](images/scr12.png)
+
+![](images/scr13.png)
+
+![](images/scr14.png)
 
 Details
 ------------------------------
 
-We provide as an experimental feature the access to a database of mass – density – Enthalpy of Vaporization – Free Energy of solvation, where the user can search for a molecule and get those values for then comparing to results of the CHARMM simulations.
+We provide as an experimental feature the access to a database of mass – density – Enthalpy of Vaporization – Free Energy of solvation, based on the David Mobley's [FreeSolv DB](https://github.com/MobleyLab/FreeSolv),  where the user can search for a molecule and get those values for then comparing to results of the CHARMM simulations.
 
 The user can search molecules by name, formula or SMILES notation [Wikipedia details](http://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system).
 
@@ -36,6 +38,5 @@ The server database is read only, and the local database should be read/write (f
 
 Ideas of improvements : The user should have the possibility to propose new compounds or new values to the development team, then the online server-hosted database could grow interactively (of course after a checking procedure).
 
-[[https://github.com/FHedin/FittingWizard/blob/master/ressources/db.png|alt=db]]
-
+![](images/db.png)
 

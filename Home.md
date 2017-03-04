@@ -1,4 +1,4 @@
-[[https://github.com/FHedin/FittingWizard/blob/master/ressources/workflow2.png|alt=banner]]
+![](images/workflow2.png)
 
 Welcome to the FittingWizard wiki!
 
