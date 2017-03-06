@@ -2,7 +2,7 @@
 # Java version
 
 Oracle's Java proprietary implementation is required for running this software 
-under Linux : this can be downloaded at :
+under Linux, version 8 : this can be downloaded at :
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 Download the **JRE** if you just plan to use the software, or the 
@@ -10,9 +10,9 @@ Download the **JRE** if you just plan to use the software, or the
 
 ## Fedora / RedHat Entreprise Linux / CentOS
 
-Check this page for instructions if you are using either Fedora 12 to 20 or 
-RedHat/CentOS 5.10 to 6.5 :
-http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-7-on-fedora-centos-red-hat-rhel
+Check this page for instructions if you are using either Fedora 24/25 or 
+CentOS/RHEL 7.3/6.8/5.11 :
+https://www.if-not-true-then-false.com/2014/install-oracle-java-8-on-fedora-centos-rhel/
 
 Please follow all the steps of the procedure, and do not forget the step 
 **alternatives --config java** for enabling the use of the Oracle 
@@ -20,7 +20,7 @@ implementation.
 
 ## Ubuntu
 Check this page for instructions if you are using Ubuntu :
-http://www.wikihow.com/Install-Oracle-Java-on-Ubuntu-Linux
+https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
 
 # Babel/Open Babel
 Open Babel is a toolkit for manipulating chemical data : here it is 
@@ -45,7 +45,7 @@ already the case for most of the Linux distributions, if not please check the
 documentation pages of your distribution for more instructions.
 
 Alternatively, you can download and compile Python 2.7 by yourself :
-http://www.python.org/download/releases/2.7/}{http://www.python.org/download/releases/2.7
+http://www.python.org/download/releases/2.7
 
 ## NumPy and SciPy
 
